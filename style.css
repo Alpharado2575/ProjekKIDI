@@ -1,0 +1,160 @@
+:root {
+  --primary: #3E0703;
+  --secondary: #8C1007;
+  --accent: #FFF0C4;
+  --dark-bg: #1E1E1E;
+  --dark-text: #FFF;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: var(--accent);
+  color: var(--primary);
+  transition: background 0.3s, color 0.3s;
+}
+
+header {
+  background: var(--primary);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  align-items: center;
+}
+
+header button {
+  background: var(--secondary);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background: var(--secondary);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 1rem;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background: var(--primary);
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 2rem 0;
+}
+.hero-section {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+.blur-banner {
+  width: 100%;
+  height: 80px; 
+  background-color: rgba(255, 253, 247, 0.4);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: center;   
+  align-items: center;       
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+}
+.blur-banner h2 {
+  font-size: 2.5rem;
+  color: #0F3460;
+  font-weight: bold;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.blur-banner h2::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 8px;
+  background-color: #FF6B35;
+  margin-top: 4px;
+  border-radius: 4px;
+}
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.logo-area {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.logo-area img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.logo-area h2 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.motto {
+  font-style: italic;
+  color: #FF6B35;
+  margin-top: 8px;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background: var(--dark-bg);
+  color: var(--dark-text);
+}
+
+.dark-mode .card {
+  background: #333;
+  color: var(--dark-text);
+}
+
+footer {
+  text-align: center;
+  background: var(--primary);
+  color: white;
+  padding: 1rem;
+}

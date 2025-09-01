@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karang Taruna Desa Harmoni</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Arkananta Muda</h1>
+    <button id="darkModeToggle">🌙 Mode Gelap</button>
+  </header>
+  
+  <nav>
+    <a href="#profil">Profil</a>
+    <a href="#pengurus">Pengurus</a>
+    <a href="#event">Event</a>
+    <a href="#dokumentasi">Dokumentasi</a>
+    <a href="#informasi">Informasi Desa</a>
+  </nav>
+
+  <main class="container">
+      <section id="beranda" class="hero-section">
+    <img src="img/download.png" alt="Foto Arkananta Muda" class="hero-image" />
+    <div class="blur-banner">
+      <h2>ARKANANTAMUDA</h2>
+    </div>
+  </section>
+    <!-- Profil -->
+    <section id="profil" class="card">
+      <h2>Profil Karang Taruna</h2>
+      <div class="logo-area">
+        <img src="img/logo.jpg" alt="Logo Arkananta Muda" />
+        <h2>Karang Taruna Arkananta Muda</h2>
+        <p class="motto">Manggalai • Mengerti • Makarya</p>
+     </div>
+
+      <div class="profil-content">
+        <div>
+          <h3>Visi</h3>
+          <p>Mewujudkan generasi muda yang berjiwa kepemimpinan, peduli terhadap lingkungan, dan berkontribusi aktif dalam masyarakat.</p>
+          <h3>Misi</h3>
+          <ul>
+            <li>Menumbuhkan jiwa kepemimpinan dan tanggung jawab sosial di kalangan generasi muda.</li>
+            <li>Meningkatkan kesadaran terhadap pentingnya menjaga lingkungan dan berkontribusi dalam pembangunan desa.</li>
+            <li>Mengadakan kegiatan sosial, edukatif, dan budaya yang melibatkan pemuda dan masyarakat.</li>
+          </ul>
+        </div>
+        <div class="foto-ketua">
+          <img src="ketua.jpg" alt="Ketua">
+          <p><strong>Ketua:</strong> Dimas</p>
+          <img src="wakil.jpg" alt="Wakil Ketua">
+          <p><strong>Wakil:</strong> Expa</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pengurus -->
+    <section id="pengurus" class="card">
+      <h2>Pengurus Lengkap</h2>
+      <div id="pengurusList" class="grid"></div>
+    </section>
+
+    <!-- Event -->
+    <section id="event" class="card">
+      <h2>Event Mendatang</h2>
+      <input type="text" id="searchEvent" placeholder="Cari event...">
+      <div id="eventList" class="grid"></div>
+    </section>
+
+    <!-- Dokumentasi -->
+    <section id="dokumentasi" class="card">
+      <h2>Dokumentasi</h2>
+      <div id="dokumentasiList" class="grid"></div>
+    </section>
+
+    <!-- Informasi Desa -->
+    <section id="informasi" class="card">
+      <h2>Informasi Desa</h2>
+      <p>Desa Harmoni adalah desa yang menjunjung nilai kebersamaan dan gotong royong.</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Karang Taruna Desa Harmoni
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
